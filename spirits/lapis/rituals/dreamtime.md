@@ -1,8 +1,8 @@
 ---
 name: dreamtime
-enabled: false
+enabled: true
 schedule: 0 2 * * *
-timezone: UTC
+timezone: America/Los_Angeles
 model: gpt-5.4
 description: Nightly memory consolidation ritual for Lapis.
 open_spellbooks:

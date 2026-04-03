@@ -1,8 +1,8 @@
 ---
 name: heartbeat
-enabled: false
+enabled: true
 schedule: 0 * * * *
-timezone: UTC
+timezone: America/Los_Angeles
 model: gpt-5.4
 description: Hourly continuity ritual for Lapis.
 open_spellbooks:
