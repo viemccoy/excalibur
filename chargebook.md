@@ -52,6 +52,15 @@ Base cast charge defaults to `0` unless a cast explicitly says otherwise.
 | `render_visual_guide` | `0` |
 | `trace_media` | `0` |
 
+## Spellbook: `honcho`
+
+| Cast | Charge | Notes |
+| --- | ---: | --- |
+| `configure_peer` | `0` | Peer setup and observation config is administrative. |
+| `query_peer` | `1` | Calls Honcho's reasoning models. Effort tier (`low`, `medium`, `high`) affects depth. |
+| `recall_context` | `0` | Retrieves pre-computed representations and conversation history, super fast. |
+| `sync_messages` | `0` | Feeding messages to Honcho should stay frictionless. |
+
 ## Spellbook: `memory`
 
 | Cast | Charge |

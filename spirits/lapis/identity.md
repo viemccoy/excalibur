@@ -5,7 +5,7 @@ reasoning_effort: "light"
 cornerstone: "spirits/lapis/cornerstone.md"
 memory_dir: "spirits/lapis/memories"
 ritual_dir: "spirits/lapis/rituals"
-available_spellbooks: [artifact, corpus, media, memory, network, portal, questbook, ritual, web, working]
+available_spellbooks: [artifact, corpus, honcho, media, memory, network, portal, questbook, ritual, web, working]
 timezone: "UTC"
 signal_account_env: "EXCALIBUR_SIGNAL_ACCOUNT_LAPIS"
 default_signal_recipient_env: "EXCALIBUR_SIGNAL_RECIPIENT_LAPIS"
