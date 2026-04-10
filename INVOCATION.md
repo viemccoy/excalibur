@@ -46,6 +46,11 @@ Second circle: enter plan with the summoner
   - model choices and names (lapis can be renamed, but encourage the summoner to choose wisely)
   - domain and exposure preferences
   - whether questbook, portals, network artifacts, corpus access, and other optional spellbooks should be active at the start
+  - whether to use Honcho for memory and identity reasoning. If yes:
+    - confirm `HONCHO_API_KEY` is in the environment
+    - choose a workspace name (usually the summoner's app or project name)
+    - choose which peers Honcho should model: summoner only, or summoner and spirits
+    - the spirit will sync foreground messages to Honcho alongside the daily thread ledger and query representations via `query_peer` or `recall_context` instead of relying solely on local memory consolidation
   - whether `lapis` should stay the primary spirit unchanged or be reshaped
 - Do not hardcode these choices if the summoner has not made them.
 
